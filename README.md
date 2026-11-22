@@ -14,6 +14,18 @@
 
 ---
 
+## Mobile apps I built
+
+I built these Flutter apps from scratch alongside backend, web, design and QA teammates.
+
+| App | One engineering decision |
+| --- | --- |
+| [Fluency live](https://apps.apple.com/sa/app/fluency-live/id6745734835) | I made native listener cleanup awaitable so the next live lesson can start with a fresh meeting client. |
+| [Cita Health](https://apps.apple.com/sa/app/cita-health/id6756308958) | I kept the patient, service, appointment time and insurance together in a Freezed booking model managed with Riverpod. |
+| [Remotely Tasks](https://play.google.com/store/apps/details?id=com.remotely.remotely_tasks) | I built a camera for field inspections so a worker can review or retake a photo before attaching it to a checklist. |
+
+Two examples of my work on package forks are [phone number validation](https://github.com/Nadii7/intl_phone_field/commit/8766b9c456ecaa6cd86564e81a8a4ec146786767) and [host-controlled meeting exits](https://github.com/Nadii7/updated_dyte_uikit).
+
 ## 👨‍💻 About Me
 
 I started my journey in **2018 as an Android developer**, writing Java and learning the craft from the ground up — no bootcamp, no formal training, just curiosity and code. Over the years I transitioned into Flutter, fell in love with the framework, and worked my way up through the ranks.
@@ -26,7 +38,7 @@ Outside of work, I believe the best engineers are relentless learners. Whether i
 - 🔨 &nbsp;Built production apps spanning **e-commerce, social media, maps & geo-location, and real-time messaging**
 - 🧱 &nbsp;Strong believer in **Clean Architecture**, SOLID, and writing code your future self will thank you for
 - 🌱 &nbsp;Always exploring — currently going deeper on **CI/CD, performance tuning, and Flutter internals**
-- 💬 &nbsp;Happy to talk **Flutter, Dart, Android, mobile architecture, or mobile architecture**
+- 💬 &nbsp;Happy to talk **Flutter, Dart, Android, mobile architecture, or native integrations**
 - 📫 &nbsp;**m7md.nadii@gmail.com**
 
 ---
