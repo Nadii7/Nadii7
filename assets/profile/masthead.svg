@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="288" viewBox="0 0 1040 288" role="img" aria-labelledby="title desc">
+  <title id="title">Mohamed Nadii · Senior Mobile Developer</title>
+  <desc id="desc">Cairo, Egypt. React Native, Flutter and native Android. An exploded mobile interface shows the screen, components and native layers.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#426069"/>
+    </pattern>
+    <linearGradient id="screen" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#bcf8d6"/><stop offset="1" stop-color="#77d5bc"/>
+    </linearGradient>
+    <g id="plate"><rect x="-84" y="-102" width="168" height="204" rx="17"/></g>
+  </defs>
+  <rect width="1040" height="288" rx="20" fill="#112a32"/>
+  <path d="M628 1h392q19 0 19 19v248q0 19-19 19H577Z" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M48 51h26" stroke="#a6f0ce" stroke-width="4"/>
+    <text x="86" y="57" fill="#a6f0ce" font-size="17" font-weight="700" letter-spacing="2">CAIRO, EGYPT</text>
+    <text x="44" y="140" fill="#f9f8ed" font-size="74" font-weight="700" letter-spacing="-4">Mohamed Nadii</text>
+    <text x="48" y="190" fill="#f9f8ed" font-size="34" letter-spacing="-0.8">Senior Mobile Developer</text>
+    <text x="49" y="248" fill="#b7cfd0" font-size="21">React Native  ·  Flutter  ·  Native Android</text>
+  </g>
+  <g stroke-linejoin="round">
+    <g transform="matrix(.99 .37 -.68 .55 828 195)" fill="#20474d" stroke="#69a59b" stroke-width="2"><use href="#plate"/></g>
+    <g transform="matrix(.99 .37 -.68 .55 828 163)" fill="#34625e" stroke="#80b6a9" stroke-width="2"><use href="#plate"/></g>
+    <g transform="matrix(.99 .37 -.68 .55 828 128)" fill="url(#screen)" stroke="#d4f7dd" stroke-width="2">
+      <use href="#plate"/>
+      <g fill="#183f42" stroke="none">
+        <rect x="-58" y="-76" width="42" height="8" rx="4"/>
+        <rect x="-58" y="-55" width="116" height="58" rx="7"/>
+        <rect x="-58" y="24" width="16" height="16" rx="4"/>
+        <rect x="-31" y="25" width="81" height="5" rx="2.5"/><rect x="-31" y="35" width="45" height="4" rx="2" opacity=".55"/>
+        <rect x="-58" y="55" width="16" height="16" rx="4"/>
+        <rect x="-31" y="56" width="71" height="5" rx="2.5"/><rect x="-31" y="66" width="37" height="4" rx="2" opacity=".55"/>
+      </g>
+      <path d="m-46 -22 20 -11 16 5 21 -11 17 5 17 -10" fill="none" stroke="#a6f0ce" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
